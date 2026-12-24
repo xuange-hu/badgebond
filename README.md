@@ -6,19 +6,19 @@
 
 ```bash
 cd badgebond
-python -m pip install -e .
+python -m pip install "badgebond @ git+https://github.com/xuange-hu/badgebond@v1"
 python -m badgebond --readme config/README.md --collect config/collect.txt
 python -m badgebond --readme config/README.md --collect config/collect.txt --format json
 python -m badgebond --readme config/README.md --collect config/collect.txt --fail-on critical
 ```
 
-第一条命令节选输出：
+第一条命令输出：
 
 ```text
 badgebond report
-  scanned   : 4
-  findings  : 2
-  [critical  ] BB001 README.md:3 badge count mismatch
+  scanned   : 5
+  findings  : 1
+  [critical] BB001 README.md:3 badge count mismatch
              evidence: badge=288 collected=272
 ```
 
