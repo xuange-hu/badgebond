@@ -1,5 +1,8 @@
 # badgebond
 
+
+[![ci](https://github.com/xuange-hu/badgebond/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/xuange-hu/badgebond/actions/workflows/ci.yml) [![v1](https://img.shields.io/badge/tag-v1-blue)](https://github.com/xuange-hu/badgebond/releases/tag/v1)
+
 **README 徽章写着 288 passed，CI 实际收集 272 条——访客读到的第一个数字就是假的。badgebond 把徽章数字和测试收集数绑在一起。** 零依赖 Python 3.10+；text/json 双出口共用同一份 Report；每条结论带可复核证据。
 
 ## 三步跑通
